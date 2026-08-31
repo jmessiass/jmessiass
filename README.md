@@ -22,6 +22,7 @@ Sou o fundador da **[B2SEC](https://b2sec.com.br)**, uma consultoria focada em p
 * **LinkedIn:** [linkedin.com/in/jmessias](https://www.linkedin.com/in/jmessias/)
 * **Site da B2SEC:** [b2sec.com.br](https://b2sec.com.br)
 * **E-mail:** [jonathan.tif@gmail.com](mailto:jonathan.tif@gmail.com)
+* **Linktree:** [linktr.ee/jmessias](https://linktr.ee/jmessias)
 
 ### 📊 Minhas Estatísticas no GitHub:
 <p align="center">
